@@ -1,0 +1,1 @@
+Folder ‘documentation’ contains documentation files for BPMN format (*.xsd files contain schema, *.pdf contains descriptive text and examples). Use them to get all necessary information for you to understand bpmn. Try to implement all features of BPMN format from this documentation.
